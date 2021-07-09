@@ -8,7 +8,7 @@ it will install minimal arch to your windows pc
 3. copy all files to ~/username/patent/* and type this (it will create exe prom .py file with all deps):
 `cd ~/patent/ && rm -rf build/ && python3.exe setup.py build && cp -r insert_me/* build/exe.mingw-3.8/`
 this command will create files in C:\msys64\home\username\patent\build\exe.mingw-3.8 , it's ready to use .exe
-4. use this to create install pkg:
+## use this to create install pkg
 5. install nsis
 https://nsis.sourceforge.io/Download
 6. install plugin to config access permissions
