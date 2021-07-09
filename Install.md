@@ -1,5 +1,6 @@
 Install from source process:
-# install http://mingw-w64.org/doku.php/download
+# install mingw
+http://mingw-w64.org/doku.php/download
 it will install minimal arch to your windows pc
 # open mingw64
 # type this:
