@@ -1,7 +1,7 @@
-# Install from source process:
-1) install http://mingw-w64.org/doku.php/download
-_it will install minimal arch to your windows pc_
-2) open mingw64
+Install from source process:
+# 1) install http://mingw-w64.org/doku.php/download
+it will install minimal arch to your windows pc
+# 2) open mingw64
 3) type this:
 # pkg update
 pacman -Suy
