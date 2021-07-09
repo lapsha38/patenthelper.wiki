@@ -9,15 +9,15 @@ it will install minimal arch to your windows pc
 `cd ~/patent/ && rm -rf build/ && python3.exe setup.py build && cp -r insert_me/* build/exe.mingw-3.8/`
 this command will create files in C:\msys64\home\username\patent\build\exe.mingw-3.8 , it's ready to use .exe
 4. use this to create install pkg:
-4.1 install nsis
+5. install nsis
 https://nsis.sourceforge.io/Download
-4.2 install plugin to config access permissions
+6. install plugin to config access permissions
 https://nsis.sourceforge.io/AccessControl_plug-in
-4.3 install gui for create nsis script
+7. install gui for create nsis script
 https://nsis.sourceforge.io/Venis_IX
-5. open Venis, chose install directory, name and other stuff
-5.1 open script from last step to edit it
-5.2 edit some lines like this:
+8. open Venis, chose install directory, name and other stuff
+9. open script from last step to edit it
+10. edit some lines like this:
 `CreateShortCut "$DESKTOP\PatentHelper.lnk" "$INSTDIR\PatentHelper.exe"
 SetOutPath "C:\ProgramData\PatentHelper"
 File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\database.db"
@@ -25,4 +25,4 @@ File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\LastMail.txt"
 File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\settings.ini"`
 
 
-5.3. open nsis, chose ready script and make install.exe
+11. open nsis, chose ready script and make install.exe
