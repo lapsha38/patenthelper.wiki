@@ -15,13 +15,13 @@ https://nsis.sourceforge.io/Download
 https://nsis.sourceforge.io/AccessControl_plug-in
 # install gui for create nsis script
 https://nsis.sourceforge.io/Venis_IX
-##  open Venis, chose install directory, name and other stuff
+## open Venis, chose install directory, name and other stuff
 ## open script from last step to edit it
 ## edit some lines like this:
-`* 	CreateShortCut "$DESKTOP\PatentHelper.lnk" "$INSTDIR\PatentHelper.exe"`
-`* 	SetOutPath "C:\ProgramData\PatentHelper"`
-`* 	File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\database.db"`
-`* 	File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\LastMail.txt"`
-`* 	File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\settings.ini"`
+`* CreateShortCut "$DESKTOP\PatentHelper.lnk" "$INSTDIR\PatentHelper.exe"`
+`* SetOutPath "C:\ProgramData\PatentHelper"`
+`* File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\database.db"`
+`* File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\LastMail.txt"`
+`* File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\settings.ini"`
 
 ## open nsis, chose ready script and make install.exe
