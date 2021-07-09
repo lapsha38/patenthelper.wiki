@@ -18,11 +18,9 @@ https://nsis.sourceforge.io/Venis_IX
 8. open Venis, chose install directory, name and other stuff
 9. open script from last step to edit it
 10. edit some lines like this:
-`CreateShortCut "$DESKTOP\PatentHelper.lnk" "$INSTDIR\PatentHelper.exe"
-SetOutPath "C:\ProgramData\PatentHelper"
-File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\database.db"
-File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\LastMail.txt"
-File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\settings.ini"`
-
-
+CreateShortCut "$DESKTOP\PatentHelper.lnk" "$INSTDIR\PatentHelper.exe"  
+SetOutPath "C:\ProgramData\PatentHelper"  
+File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\database.db"  
+File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\LastMail.txt"  
+File "..\..\..\msys64\home\a.golubev\patent\build\exe.mingw-3.8\settings.ini"  
 11. open nsis, chose ready script and make install.exe
