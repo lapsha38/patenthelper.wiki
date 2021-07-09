@@ -1,4 +1,4 @@
-_Install from source process:_
+# Install from source process:
 1) install http://mingw-w64.org/doku.php/download
 _it will install minimal arch to your windows pc_
 2) open mingw64
