@@ -2,7 +2,7 @@
 1. install mingw
 http://mingw-w64.org/doku.php/download
 it will install minimal arch to your windows pc
-2. open mingw64 and type this:
+2. open mingw64 and type this:  
 `pacman -Suy`  
 `pacman -S mingw-w64-x86_64-python3-pip mingw-w64-x86_64-gtk3 mingw-w64-x86_64-python3-gobject mingw-w64-x86_64-sqlite mingw-w64-x86_64-python-dateutil mingw-w64-x86_64-python-cx-freeze mingw-w64-x86_64-python-setuptools mingw-w64-x86_64-harfbuzz`  
 3. copy all files to `~/username/patent/*` and type this (it will create exe prom .py file with all deps):  
